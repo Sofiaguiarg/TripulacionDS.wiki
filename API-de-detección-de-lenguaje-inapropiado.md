@@ -34,3 +34,14 @@ text: El texto que se quiere analizar.
   "score": 0.0
 }
 
+## Algunos errores que puede arrojar la API son:
+
+Ejemplos:
+
+400 Bad Request: Si el parámetro text está vacío o tiene un formato inválido.
+
+404 Not Found: Si la URL de la API no existe o está mal escrita.
+
+405 Method Not Allowed: Si se usa un método diferente a POST para acceder a la API.
+
+500 Internal Server Error: Si hay algún problema con el servidor o la aplicación de Flask que impide analizar el texto.
