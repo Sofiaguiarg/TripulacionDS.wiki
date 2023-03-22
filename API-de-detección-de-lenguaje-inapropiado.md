@@ -1,6 +1,11 @@
 Esta API permite analizar textos dados por el usuario y detectar si contienen palabras o expresiones inapropiadas, en español. La API utiliza un modelo de inteligencia artificial que clasifica los textos según su grado de inapropiedad y devuelve una lista de las palabras ofensivas encontradas. 
 
-Sólo requiere enviar un parámetro llamado text con el texto deseado. La API devuelve un objeto JSON con el texto original, las palabras inapropiadas y un score entre 0 y 1 que indica el nivel de inapropiedad del texto. 
+Sólo requiere enviar un parámetro llamado text con el texto deseado. La API devuelve un objeto JSON con el texto original, las palabras inapropiadas y un score entre 1 y 5 que indica el nivel de inapropiedad del texto, como se describe a continuación:
+1: Vulgar
+2: Discriminatorio
+3: Violento
+4: Acoso
+5: Texto aceptable 
 
 La API es útil para moderar el contenido de redes sociales, foros, comentarios o chats.
 
