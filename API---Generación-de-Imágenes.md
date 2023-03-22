@@ -10,9 +10,9 @@ Método: POST
 
 Parámetros: 
 
-prompt: El texto que se quiere convertir en imagen. 
+prompt: "El texto que se quiere convertir en imagen."
 
-Respuesta: Una imagen generada a partir del texto del parámetro prompt. 
+Respuesta: {url: "URL de la imagen"} 
 
 
 ### Ejemplo: 
