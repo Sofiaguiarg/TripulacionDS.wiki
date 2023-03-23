@@ -14,7 +14,7 @@ La API es útil para moderar el contenido de redes sociales, foros, comentarios 
 
 ## Detalles técnicos de la API
 
-URL: https://flask-production-782a.up.railway.app/bad-lenguage
+URL: https://flask-production-782a.up.railway.app/bad-language
 
 **Método**: POST
 
